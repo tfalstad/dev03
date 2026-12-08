@@ -72,16 +72,6 @@
         0 var(--depth) 0 0 var(--ink),
         0 calc(var(--depth) + var(--cast, 8px)) var(--blur, 14px) var(--cast-c, rgba(8, 12, 16, 0.38));
     box-shadow: var(--solid);
-    /* The face's bottom edge takes the wall colour, so the face runs straight into the
-       wall and the only dark line at the bottom is the wall's own outline. */
-    border-bottom-color: var(--wall);
-}
-
-/* Pieces with no wall showing keep an ink bottom edge. */
-.fr-plate-quiet,
-.fr-key:active,
-.fr-key.is-on {
-    border-bottom-color: var(--ink);
 }
 
 .fr-slab {
@@ -1126,4 +1116,27 @@
     .fr-lights-bulb {
         animation: none;
     }
+}
+
+/* ---------- block faces (keep last) ---------- */
+
+/* The face's bottom edge takes the wall colour, so the face runs straight into the wall
+   and the only dark line at the bottom is the wall's own outline. This sits at the end of
+   the file because each piece's own `border` shorthand would otherwise reset it to ink. */
+.fr-slab,
+.fr-panel,
+.fr-key,
+.fr-tile,
+.fr-plate,
+.fr-proof-tile,
+.fr-way,
+.fr-id img {
+    border-bottom-color: var(--wall);
+}
+
+/* Pieces with no wall showing keep an ink bottom edge. */
+.fr-plate-quiet,
+.fr-key:active,
+.fr-key.is-on {
+    border-bottom-color: var(--ink);
 }
