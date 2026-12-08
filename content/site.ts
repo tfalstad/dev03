@@ -295,7 +295,7 @@ export const cv = {
             title: "Chief Product Officer (fractional)",
             org: "Uncanny Ridge",
             dates: "2016 – 2019",
-            note: "Built RelayCars, a VR car showroom with more than 1M downloads and one of the first 10 titles on Magic Leap One.",
+            note: "Managed development for RelayCars, a VR car showroom with more than 1M downloads and one of the first 10 titles on Magic Leap One.",
             href: "https://www.digitaltrends.com/cars/relaycars-virtual-reality-car-buying-news-details/",
         },
         { title: "VP of Product", org: "Backcode", dates: "2013 – 2016" },
