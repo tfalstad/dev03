@@ -52,9 +52,10 @@
 
 /* ---------- shared pieces ---------- */
 
-/* Solid pieces are moulded blocks seen from slightly above: a lit top face, a front wall
-   in a darker shade of the same colour (with a darker band where it rounds under), and a
-   soft shadow on whatever they sit on. --depth is how tall the block stands. */
+/* Solid pieces are clay keys (the house recipe, claymorphism with brutalist outlines):
+   a heavy ink outline, a lit top edge, a bottom shaded in the piece's own colour (--wall),
+   and a hard ink shadow with no blur, offset down and to the right. --depth sets how far
+   the shadow sits out, so how tall the piece stands; keys press down into it. */
 .fr-slab,
 .fr-panel,
 .fr-key,
@@ -63,14 +64,11 @@
 .fr-proof-tile,
 .fr-way,
 .fr-id img {
-    --wall-lo: color-mix(in srgb, var(--wall) 76%, #000000);
     --solid:
         inset 0 3px 0 var(--hi, #ffffff),
-        inset 0 -5px 6px var(--shade, rgba(18, 23, 28, 0.1)),
-        0 calc(var(--depth) - 4px) 0 -3px var(--wall),
-        0 var(--depth) 0 -3px var(--wall-lo),
-        0 var(--depth) 0 0 var(--ink),
-        0 calc(var(--depth) + var(--cast, 8px)) var(--blur, 14px) var(--cast-c, rgba(8, 12, 16, 0.38));
+        inset 0 -7px 9px color-mix(in srgb, var(--wall) 60%, transparent),
+        inset 0 -2px 0 var(--shade, rgba(18, 23, 28, 0.12)),
+        round(calc(var(--depth) * 0.4), 1px) round(calc(var(--depth) * 0.5), 1px) 0 var(--ink);
     box-shadow: var(--solid);
 }
 
@@ -144,13 +142,13 @@
 }
 
 .fr-key:hover {
-    transform: translateY(3px);
-    --depth: 6px;
+    transform: translate(1px, 2px);
+    --depth: 5px;
 }
 
 .fr-key:active,
 .fr-key.is-on {
-    transform: translateY(9px);
+    transform: translate(4px, 5px);
     box-shadow: inset 0 5px 0 rgba(18, 23, 28, 0.24);
     padding: 12px 10px 9px;
 }
@@ -205,12 +203,12 @@
 }
 
 .fr-detail .fr-key:hover {
-    transform: translateY(1px);
-    --depth: 4px;
+    transform: translate(1px, 1px);
+    --depth: 3px;
 }
 
 .fr-detail .fr-key:active {
-    transform: translateY(5px);
+    transform: translate(2px, 3px);
 }
 
 .fr :focus-visible {
@@ -1116,27 +1114,4 @@
     .fr-lights-bulb {
         animation: none;
     }
-}
-
-/* ---------- block faces (keep last) ---------- */
-
-/* The face's bottom edge takes the wall colour, so the face runs straight into the wall
-   and the only dark line at the bottom is the wall's own outline. This sits at the end of
-   the file because each piece's own `border` shorthand would otherwise reset it to ink. */
-.fr-slab,
-.fr-panel,
-.fr-key,
-.fr-tile,
-.fr-plate,
-.fr-proof-tile,
-.fr-way,
-.fr-id img {
-    border-bottom-color: var(--wall);
-}
-
-/* Pieces with no wall showing keep an ink bottom edge. */
-.fr-plate-quiet,
-.fr-key:active,
-.fr-key.is-on {
-    border-bottom-color: var(--ink);
 }
