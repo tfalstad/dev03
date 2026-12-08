@@ -428,18 +428,26 @@
     border: 3px solid var(--ink);
     border-radius: 18px;
     padding: 10px 10px 14px;
-    transition: transform 70ms ease-out, box-shadow 70ms ease-out;
+    --neon: 255, 106, 26;
+    transition: transform 70ms ease-out, box-shadow 180ms ease-out;
     cursor: pointer;
 }
 
+/* On hover a card dips slightly and picks up a soft dark-orange neon glow around its
+   outline (Travis 12/8). */
 .fr-tile:hover {
-    transform: translateY(4px);
+    transform: translate(1px, 2px);
     --depth: 10px;
+    box-shadow:
+        var(--solid),
+        0 0 0 2px rgba(var(--neon), 0.8),
+        0 0 12px 3px rgba(var(--neon), 0.6),
+        0 0 30px 8px rgba(var(--neon), 0.28);
 }
 
 .fr-tile.is-on,
 .fr-tile:active {
-    transform: translateY(14px);
+    transform: translate(6px, 7px);
     background: var(--mist);
     box-shadow: inset 0 6px 0 rgba(18, 23, 28, 0.24);
 }
