@@ -19,12 +19,12 @@ export const hero = {
 
 export const proof = [
     {
-        figure: "140M",
-        label: "users on the platform I built at Talespin (now part of Cornerstone OnDemand)",
+        figure: "300,000+",
+        label: "learners added at Talespin (acquired by Cornerstone OnDemand in 2024)",
     },
     {
-        figure: "$250M+",
-        label: "in revenue from products I have led",
+        figure: "60+",
+        label: "people on the largest team I have led",
     },
     {
         figure: "13",
@@ -55,9 +55,9 @@ export const work = {
             role: "VP of Product",
             body: [
                 "At Talespin I created the Product and Learning Experience Design team: game and learning designers, data scientists, narrative designers, 3D artists, subject matter experts and UX researchers.",
-                "We used a learning engineering approach to design every part of the platform: the web-based authoring tool, the content player, the analytics dashboard and the skills and competency model. We also designed more than 100 interactive learning experiences.",
+                "We used a learning engineering approach to design every part of the platform: the web-based authoring tool, the content player, the analytics dashboard and the skills and competency model. We also produced more than 200 learning modules.",
                 "With Pearson we piloted “Where’d Everybody Go?”, a 30-module immersive learning world about leading a decentralized workforce.",
-                "Cornerstone OnDemand acquired the company in 2024, and the platform now supports 140M users.",
+                "Cornerstone OnDemand acquired the company in 2024. Its platform reaches 140M users.",
             ],
             stats: [
                 { figure: "4x", label: "faster learning" },
@@ -107,7 +107,7 @@ export const work = {
             role: "Cofounder and Chief Product Officer",
             body: [
                 "I lead product at Mixta and served as Principal Investigator on an NSF SBIR titled “Education and Training for an AI-Integrated Future.”",
-                "We build authoring tools and a skills ontology so a domain expert (a nurse educator, a plant manager) can create adaptive, measurable training without a production team. Pilots with 10 universities and our first enterprise trials are underway.",
+                "We build authoring tools and a skills ontology so a domain expert (a nurse educator, a plant manager) can create adaptive, measurable training without a production team. Mixta serves enterprise learning, technical training and healthcare education through partnerships with a leading provider in each.",
             ],
             stats: [],
             statsNote: "",
@@ -292,14 +292,14 @@ export const cv = {
         { title: "Product Advisor", org: "Symptom Media and others", dates: "2024 – now" },
         { title: "VP of Product", org: "Talespin", dates: "2019 – 2024" },
         {
-            title: "Chief Product Officer (fractional)",
+            title: "Consultant",
             org: "Uncanny Ridge",
-            dates: "2016 – 2019",
+            dates: "2014 – 2019",
             note: "Managed development for RelayCars, a VR car showroom with more than 1M downloads and one of the first 10 titles on Magic Leap One.",
             href: "https://www.digitaltrends.com/cars/relaycars-virtual-reality-car-buying-news-details/",
         },
         { title: "VP of Product", org: "Backcode", dates: "2013 – 2016" },
-        { title: "Director of Product", org: "Creative Technologies", dates: "2010 – 2013" },
+        { title: "Director of Product", org: "Creative Technologies", dates: "2010 – 2014" },
         { title: "Director of Product Marketing", org: "Electronic Arts", dates: "2008 – 2009" },
     ] as { title: string; org: string; dates: string; note?: string; href?: string }[],
     experienceLabel: "Experience",
